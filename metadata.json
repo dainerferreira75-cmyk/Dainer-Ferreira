@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal — Aula Digital",
+  "description": "Portal institucional con registro, inicio de sesión seguro, panel privado, aula de clase interactiva y persistencia en PostgreSQL de Neon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
